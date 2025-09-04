@@ -1,7 +1,12 @@
 # AdvDCT
 # A Novel Adversarial Gray-Box Attack on DCT-based Deepfake Detectors
 
-**Authors:** Francesco Guarnera, Luca Guarnera, Alessandro Ortis, Sebastiano Battiato, Giovanni Puglisi
+**Authors:**  
+- Francesco Guarnera – University of Catania, Department of Mathematics and Computer Science – [francesco.guarnera@unict.it](mailto:francesco.guarnera@unict.it)  
+- Luca Guarnera – University of Catania, Department of Mathematics and Computer Science – [luca.guarnera@unict.it](mailto:luca.guarnera@unict.it)  
+- Alessandro Ortis – University of Catania, Department of Mathematics and Computer Science – [alessandro.ortis@unict.it](mailto:alessandro.ortis@unict.it)  
+- Sebastiano Battiato – University of Catania, Department of Mathematics and Computer Science – [sebastiano.battiato@unict.it](mailto:sebastiano.battiato@unict.it)  
+- Giovanni Puglisi – University of Cagliari, Department of Mathematics and Computer Science – [giovanni.puglisi@unica.it](mailto:giovanni.puglisi@unica.it)  
 
 ---
 
