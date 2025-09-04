@@ -1,4 +1,3 @@
-# AdvDCT
 # A Novel Adversarial Gray-Box Attack on DCT-based Deepfake Detectors
 
 **Authors:**  
